@@ -4,10 +4,14 @@
 
 - Embedded Software Engineer @ [Volvo Cars](https://www.linkedin.com/company/volvocars)
 
+- Self-declared open source supporter (and somewhat addicted to it).
+
+<!--
 <br>
 
 [![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=rhobernardi&theme=chartreuse-dark&layout=compact)](https://github.com/rhobernardi)
 
+-->
 <br>
 
 <div>
