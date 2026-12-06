@@ -6,7 +6,6 @@
 
 - Open source advocate (and somewhat addicted to it).
 
-<br>
 
 <div style = "display: inline_block;" align = "start"><br>
    <img align = "center" alt="icon-Android" width="40" height="30"    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain-wordmark.svg"/>    
