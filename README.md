@@ -21,9 +21,9 @@
 -->
 <div style = "display: inline_block;" align = "start"><br>
    <img align="center" width="50" height="40" alt="icon-Linux"      src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-   <img align="center" width="50" height="40" alt="icon-Git"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain-wordmark.svg" />
    <img align="center" width="50" height="40" alt="icon-Android"    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-plain.svg"/>
-   <img align="center" width="50" height="40" alt="icon-EmbeddedC"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/embeddedc/embeddedc-original-wordmark.svg" />
+   <img align="center" width="50" height="40" alt="icon-Git"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-plain-wordmark.svg" />
+   <img align="center" width="50" height="40" alt="icon-EmbeddedC"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/embeddedc/embeddedc-original.svg" />
    <img align="center" width="50" height="40" alt="icon-Cpp"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
    <img align="center" width="50" height="40" alt="icon-Python"     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
    <img align="center" width="50" height="40" alt="icon-ZSH"     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zsh/zsh-original.svg" />
