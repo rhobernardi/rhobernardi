@@ -26,9 +26,10 @@
    <img align="center" width="50" height="40" alt="icon-EmbeddedC"  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/embeddedc/embeddedc-original.svg" />
    <img align="center" width="50" height="40" alt="icon-Cpp"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
    <img align="center" width="50" height="40" alt="icon-Python"     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-   <img align="center" width="50" height="40" alt="icon-ZSH"     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zsh/zsh-original.svg" />
+   <img align="center" width="50" height="40" alt="icon-ZSH"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zsh/zsh-original.svg" />
    <img align="center" width="50" height="40" alt="icon-Vim"        src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" />
    <img align="center" width="50" height="40" alt="icon-VSCodium"   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscodium/vscodium-plain.svg" />
+   <img align="center" width="50" height="40" alt="icon-Docker"     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" />
 </div>
 
 <br>
